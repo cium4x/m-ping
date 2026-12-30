@@ -1,0 +1,14 @@
+# Jangan pernah mengunggah keystore / rahasia
+*.keystore
+*.jks
+keystore.properties
+local.properties
+
+# Hasil build
+build/
+*.apk
+!release/M-Ping.apk
+
+.DS_Store
+.idea/
+*.iml
