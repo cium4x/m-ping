@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- M-Ping selalu gelap mewah: hitam zamrud + emas, siang dan malam. -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#E7C46A</item>
+        <item name="android:statusBarColor">#04100B</item>
+        <item name="android:navigationBarColor">#04100B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#06110D</item>
+    </style>
+</resources>
